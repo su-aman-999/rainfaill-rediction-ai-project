@@ -1,0 +1,75 @@
+What programming language is the Django framework built upon?,Python
+How does a software framework like Django benefit developers during the development of complex applications?,It provides a collection of reusable modules and tools that help avoid repetitive scripts and common errors.
+"In web development, what does the acronym ORM stand for?",Object Relational Mapping
+What is the primary function of Django's Object Relational Mapping (ORM) system?,It handles database queries and interactions without requiring the developer to write manual SQL.
+Which specific hashing algorithm and technique does Django use by default to store passwords securely?,PBKDF2 with SHA 256
+What does it mean for a web application to be 'scalable' in the context of Django?,The application's functionality can be easily extended and it can handle growth in user traffic.
+What design principle does Django follow to encourage code reusability and minimize redundancy?,The DRY (Don't Repeat Yourself) principle.
+What is the primary purpose of creating a virtual environment for a Python project?,To provide an isolated space with specific package versions to prevent conflicts between different projects.
+What is the standard terminal command used to create a virtual environment named 'env' in Python?,python -m venv env
+"On a Windows system using Git Bash, what command is used to activate a virtual environment named 'env'?",source env/scripts/activate
+"On a macOS system, how does the path to the activation script in a virtual environment differ from Windows?","It uses the 'bin' folder instead of the 'scripts' folder (e.g., source env/bin/activate)."
+What command is used to list all Python packages currently installed within an active environment?,pip freeze
+How do you exit an active virtual environment in the terminal?,By running the command 'deactivate'.
+What utility is used to create a new Django project from the command line?,django-admin
+What is the role of the 'manage.py' file in a Django project?,It is a command-line utility for interacting with the project to perform tasks like running the server or creating apps.
+Which file in a Django project contains the global configuration settings?,settings.py
+What is the purpose of the 'urls.py' file in a Django project?,It acts as a directory of URL patterns and routes requests to the appropriate view functions.
+"In the context of Python, what does the presence of an '__init__.py' file indicate about a directory?",It tells the Python interpreter that the directory should be treated as a Python package.
+Which file in a Django project handles the Web Server Gateway Interface for deployment to production servers?,wsgi.py
+What is the command to start the Django development server on your local machine?,python manage.py runserver
+What does the 'DEBUG = True' setting in 'settings.py' provide to the developer?,It displays detailed error messages and warnings on the webpage during development.
+Under what condition should the 'DEBUG' setting be set to 'False'?,When the application is deployed to a production server for live users.
+What is the purpose of the 'ALLOWED_HOSTS' list in 'settings.py'?,It specifies the domain names or IP addresses that the Django site can serve.
+What does the MVT software design pattern stand for in Django architecture?,"Model, View, Template"
+"In the MVT pattern, which component is responsible for all database-related operations?",The Model
+"In the MVT pattern, what is the role of the 'Template'?",It handles the front-end layout and user interface seen by the user.
+How does a 'View' function act as a bridge in the MVT architecture?,It contains the logic that fetches data from the Model and passes it to the Template for rendering.
+What mandatory parameter must every Django view function take?,The 'request' object.
+Which Django function is used to load an HTML template and return an 'HttpResponse' object?,render()
+"In Django templates, what is the syntax used for 'Template Tags' (logic like loops or conditions)?",{% ... %}
+"In Django templates, what is the syntax used for 'Template Variables' (printing dynamic data)?",{{ ... }}
+What is the purpose of the 'load static' tag in a Django template?,"It allows the template to access and serve static files like CSS, JavaScript, and images."
+How do Django 'apps' differ from a Django 'project'?,"A project is a collection of configurations and apps, while an app is a submodule designed to perform a specific web feature."
+What command is used to create a new app within a Django project?,python manage.py startapp [app_name]
+In which file of a Django app are database tables and fields defined?,models.py
+What is the purpose of the 'admin.py' file in a Django app?,It is used to register models so they can be managed through the built-in Django Admin Panel.
+What is the function of the 'python manage.py makemigrations' command?,It reads 'models.py' for changes and creates a migration file containing SQL instructions.
+What is the function of the 'python manage.py migrate' command?,It executes the SQL commands in the migration files to update the database schema.
+How do you create a user with administrative privileges to access the Django Admin Panel?,By running the command 'python manage.py createsuperuser'.
+"In a Django Model, what argument is required for a 'CharField' to define its size?",max_length
+Which model field attribute should be set to 'True' to make a field optional in the admin forms?,blank=True
+What is the difference between 'auto_now_add' and 'auto_now' in a 'DateTimeField'?,"'auto_now_add' sets the time only when the object is first created, while 'auto_now' updates the time every time the object is saved."
+What does the '__str__' method do in a Django Model class?,"It returns a human-readable string representation of a model instance, often used in the admin panel."
+"In Django, how are files uploaded by users (like profile pictures) categorized?",Media files
+Which 'settings.py' configuration defines the URL path used to access media files in the browser?,MEDIA_URL
+Which 'settings.py' configuration defines the absolute filesystem path where uploaded media files are stored?,MEDIA_ROOT
+How do you access the URL of an image stored in a model field named 'photo' within a template?,{{ object.photo.url }}
+What is the purpose of passing a 'context' dictionary to the 'render()' function?,"It sends Python data (variables, lists, or objects) from the view to the HTML template."
+Which ORM method is used to retrieve all records from a specific database table?,Model.objects.all()
+"Which ORM method is used to retrieve a single record matching a specific condition, like a primary key?",Model.objects.get()
+Which ORM method should be used to retrieve a subset of records that meet specific criteria?,Model.objects.filter()
+What Django shortcut function fetches an object or raises a 404 error if it is not found?,get_object_or_404()
+"In a Django template loop, how can you display a sequential count (1, 2, 3...) for each iteration?",Using '{{ forloop.counter }}'.
+"In a URL pattern like 'path(""edit/<int:pk>/"", ...)', what does '<int:pk>' represent?",A dynamic path converter that captures an integer and passes it to the view as the 'pk' argument.
+What HTML method attribute is required for forms that submit data to be stored in a database?,POST
+What security tag must be included inside every Django HTML form using the POST method?,{% csrf_token %}
+What is the purpose of the 'CSRF' token in Django forms?,To protect against Cross-Site Request Forgery attacks by verifying the request originated from the trusted site.
+How does a view function retrieve data submitted from an HTML input field named 'task'?,By accessing 'request.POST['task']'.
+Which ORM method is used to create and save a new record in the database in one step?,Model.objects.create()
+"After modifying an existing model instance in a view, what method must be called to commit changes to the database?",instance.save()
+Which Django function is used to send the user to a different URL after a successful form submission?,redirect()
+"In 'settings.py', what does the 'STATIC_URL' setting define?",The base URL for serving static files such as CSS or JavaScript.
+What does the 'STATICFILES_DIRS' setting in 'settings.py' specify?,A list of additional directories where Django will search for static files during development.
+What does 'CRUD' stand for in software development?,"Create, Read, Update, Delete"
+"In an ORM filter, how do you specify that results should be returned in descending order by a field named 'created_at'?",.order_by('-created_at')
+"In the Django Admin, what attribute in a 'ModelAdmin' class controls which fields appear as columns in the list view?",list_display
+"In the Django Admin, how do you add a search bar to a model's list page?",By adding the 'search_fields' attribute to the 'ModelAdmin' class.
+What is the purpose of the 'include()' function in a project's 'urls.py' file?,It allows the project to reference URL configurations defined within individual apps.
+What command is used to initialize a new Git repository in a project folder?,git init
+What Git command prepares all changed files in the current directory for a commit?,git add -A
+What is the purpose of a 'git commit' command?,To create a snapshot of the changes made to the project files with a descriptive message.
+What Git command is used to upload local commits to a remote repository like GitHub?,git push origin main
+How can you make a field in a Django model unique across all table entries?,By setting 'unique=True' in the field definition.
+What is the default database engine provided by Django for new projects?,SQLite3
+What attribute in a URL 'path()' function allows you to refer to that URL by a specific name in templates?,"The 'name' parameter (e.g., name='home')."
